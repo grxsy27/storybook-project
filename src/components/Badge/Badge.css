@@ -1,0 +1,159 @@
+/* ——— Badge Wrapper (button reset) ——— */
+.badge-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 4px;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+/* ——— Envelope Icon ——— */
+.badge-icon {
+    width: 28px;
+    height: 28px;
+    transition: stroke 0.15s ease, fill 0.15s ease;
+}
+
+/* ——— Count Bubble ——— */
+.badge-count {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    font-family: sans-serif;
+    line-height: 16px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: background-color 0.15s ease;
+}
+
+/* ═══════════════════════════════════════════
+   VARIANT: default  (dark envelope, blue badge)
+═══════════════════════════════════════════ */
+.badge-default .badge-icon {
+    stroke: #1a2b3c;
+    fill: none;
+}
+
+.badge-default .badge-count {
+    background-color: #27D0FF;
+    color: #ffffff;
+}
+
+/* hover — envelope turns cyan */
+.badge-default:hover {
+    background-color: rgba(39, 208, 255, 0.1);
+}
+
+.badge-default:hover .badge-icon {
+    stroke: #27D0FF;
+}
+
+/* mousedown flash */
+.badge-default:active {
+    background-color: rgba(39, 208, 255, 0.2);
+    transform: scale(0.93);
+}
+
+/* ═══════════════════════════════════════════
+   VARIANT: pressed  (clicked state — cyan icon, no bubble)
+   Applied when the Default badge has been toggled ON
+═══════════════════════════════════════════ */
+.badge-pressed .badge-icon {
+    stroke: #27D0FF;
+    fill: rgba(39, 208, 255, 0.12);
+}
+
+/* hover while pressed */
+.badge-pressed:hover {
+    background-color: rgba(39, 208, 255, 0.15);
+}
+
+.badge-pressed:hover .badge-icon {
+    stroke: #0fb8e8;
+}
+
+/* mousedown while pressed */
+.badge-pressed:active {
+    background-color: rgba(39, 208, 255, 0.25);
+    transform: scale(0.93);
+}
+
+/* ═══════════════════════════════════════════
+   VARIANT: no-badge  (dark envelope, no bubble)
+═══════════════════════════════════════════ */
+.badge-no-badge .badge-icon {
+    stroke: #1a2b3c;
+    fill: none;
+}
+
+/* hover — envelope turns cyan */
+.badge-no-badge:hover {
+    background-color: rgba(39, 208, 255, 0.1);
+}
+
+.badge-no-badge:hover .badge-icon {
+    stroke: #27D0FF;
+}
+
+/* mousedown flash */
+.badge-no-badge:active {
+    background-color: rgba(39, 208, 255, 0.2);
+    transform: scale(0.93);
+
+}
+
+.badge-no-badge:active .badge-icon {
+    stroke: #27D0FF;
+}
+
+/* ═══════════════════════════════════════════
+   VARIANT: disabled  (gray envelope, gray badge)
+═══════════════════════════════════════════ */
+.badge-disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.badge-disabled .badge-icon {
+    stroke: #9e9e9e;
+    fill: none;
+}
+
+.badge-disabled .badge-count {
+    background-color: #9e9e9e;
+    color: #ffffff;
+}
+
+/* block all interactions when disabled */
+.badge-disabled:hover,
+.badge-disabled:active {
+    background-color: transparent;
+    transform: none;
+}
+
+.badge-disabled:hover .badge-icon,
+.badge-disabled:active .badge-icon {
+    stroke: #9e9e9e;
+}
+
+/* ═══════════════════════════════════════════
+   Focus ring (keyboard accessibility)
+═══════════════════════════════════════════ */
+.badge-wrapper:focus-visible {
+    outline: 2px solid #27D0FF;
+    outline-offset: 2px;
+}

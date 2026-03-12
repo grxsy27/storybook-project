@@ -1,0 +1,74 @@
+/* ——— Wrapper ——— */
+.textfield-wrapper {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 4px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ——— Size variants ——— */
+.textfield-small {
+    width: 160px;
+}
+
+.textfield-medium {
+    width: 280px;
+}
+
+.textfield-large {
+    width: 440px;
+}
+
+/* ——— Label ——— */
+.textfield-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #103449;
+    text-transform: uppercase;
+    user-select: none;
+}
+
+/* ——— Input ——— */
+.textfield-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #103449;
+    background-color: #ffffff;
+    border: 1.5px solid #103449;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    caret-color: #103449;
+}
+
+.textfield-input::placeholder {
+    color: #103449;
+    opacity: 0.5;
+}
+
+/* ——— Focus state ——— */
+.textfield-input:focus {
+    border-color: #103449;
+    box-shadow: 0 0 0 3px rgba(16, 52, 73, 0.032);
+}
+
+/* ——— Hover state ——— */
+.textfield-input:hover:not(:focus):not(:disabled) {
+    border-color: #103449;
+}
+
+/* ——— Disabled state ——— */
+.textfield-input:disabled {
+    color: #9e9e9e;
+    border-color: #cfcfcf;
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+}
+
+.textfield-wrapper:has(.textfield-input:disabled) .textfield-label {
+    color: #9e9e9e;
+}

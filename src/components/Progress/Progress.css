@@ -1,0 +1,61 @@
+.progress-stepper {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+/* Connector line */
+.progress-line {
+    height: 2px;
+    width: 48px;
+    flex-shrink: 0;
+}
+
+.progress-line.line-completed {
+    background-color: #b0c4cc;
+}
+
+.progress-line.line-inactive {
+    background-color: #d9d9d9;
+}
+
+/* Step circle */
+.progress-step {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 600;
+    flex-shrink: 0;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.progress-step:hover {
+    opacity: 0.8;
+}
+
+/* Completed: light teal background, white checkmark */
+.progress-step.completed {
+    background-color: #c8e6f0;
+    color: white;
+    border: none;
+}
+
+/* Active: dark teal filled */
+.progress-step.active {
+    background-color: #1b3a4b;
+    color: white;
+    border: none;
+}
+
+/* Inactive: no fill, grey text */
+.progress-step.inactive {
+    background-color: #e8e8e8;
+    color: #aaaaaa;
+    border: none;
+}

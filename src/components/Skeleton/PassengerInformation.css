@@ -1,0 +1,83 @@
+/* ── Shimmer animation ──────────────────────────────────────────────────────
+   This makes the skeleton "sweep" from left to right with a light flash.
+   It works by sliding a wide gradient background across the element. */
+@keyframes passinfo-shimmer {
+    0% {
+        background-position: -700px 0;
+    }
+
+    /* gradient starts off-screen left */
+    100% {
+        background-position: 700px 0;
+    }
+
+    /* gradient ends off-screen right */
+}
+
+/* ── Base bone style ────────────────────────────────────────────────────────
+   Every skeleton block (Bone) uses this class.
+   It draws the animated grey gradient that mimics a loading placeholder. */
+.passinfo-bone {
+    display: block;
+    /* makes the <span> fill its container width */
+    border-radius: 6px;
+    /* slightly rounded corners on every bone */
+    background: linear-gradient(
+            /* three-stop gradient: grey → lighter → grey */
+            90deg,
+            /* sweep direction: left to right */
+            #d8dde3 25%,
+            /* darker grey — left edge */
+            #eaedf1 50%,
+            /* lighter grey — shimmer highlight in the middle */
+            #d8dde3 75%
+            /* darker grey — right edge */
+        );
+    background-size: 700px 100%;
+    /* gradient is wider than the element so it slides */
+    animation: passinfo-shimmer 1.4s ease-in-out infinite;
+    /* run shimmer forever */
+}
+
+/* ── Modal / card container ─────────────────────────────────────────────────
+   The outer white card with a blue border, matching the reference screenshot. */
+.passinfo-modal {
+    display: flex;
+    /* lay children out in a column */
+    flex-direction: column;
+    /* stack heading pill then row bars vertically */
+    gap: 10px;
+    /* space between each bone */
+    width: 460px;
+    /* fixed width matching the reference */
+    padding: 20px 20px;
+    /* inner breathing room on all sides */
+    background: #ffffff;
+    /* white background inside the card */
+    border-radius: 10px;
+    /* rounded card corners */
+    box-sizing: border-box;
+    /* padding included in the 460px width */
+}
+
+/* ── Short heading pill (top-left label placeholder) ───────────────────────
+   Represents a short title like "Passenger 1" or a section label. */
+.passinfo-heading-pill {
+    width: 120px;
+    /* short — about a quarter of the card width */
+    height: 14px;
+    /* thin pill height */
+    border-radius: 7px;
+    /* fully rounded pill shape */
+}
+
+/* ── Full-width row bars ────────────────────────────────────────────────────
+   Each bar represents one row of form data (e.g. name, email, passport no.). */
+.passinfo-row-bar {
+    width: 100%;
+    /* stretches to fill the full card width */
+    height: 22px;
+    /* taller than the heading — represents a form field */
+    border-radius: 6px;
+    /* slightly rounded to match the bone base */
+}

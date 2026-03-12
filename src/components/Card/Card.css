@@ -1,0 +1,111 @@
+:root{
+    --primary-color: #103449;
+    --secondary-color: #27D0FF;
+    --tertiary-color: #E5E7EB;
+    --background-white: #FFFFFF;
+    --false-black: #404040;
+    --gray: #9CA3AF;
+    --primary-gray: #E5E7EB;
+    --table-font-size: 14px;
+    --table-font-weight: 700;
+    --table-family-font: "poppins";
+}
+.card {
+    /* background: rgba(255, 255, 255, 0.1); */
+    background-color: var(--primary-color);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+/* =====================
+   Size Variants
+   ===================== */
+.card--size-small {
+    width: 240px;
+}
+
+.card--size-medium {
+    width: 280px;
+}
+
+.card--size-large {
+    width: 360px;
+}
+
+/* =====================
+   Image placeholder
+   ===================== */
+.card-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* Variant: filled — solid white box */
+.card-image--filled {
+    background-color: var(--background-white);
+    border: none;
+}
+
+/* Variant: outlined — white box with visible border */
+.card-image--outlined {
+    background-color: var(--background-white);
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+}
+
+.card-image-alt {
+    display: none;
+}
+
+/* =====================
+   Card body text
+   ===================== */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 0 2px;
+}
+
+.card-title {
+    font-family: var(--table-family-font);
+    font-size: var(--table-font-size);
+    font-weight: var(--table-font-weight);
+    color: var(--background-white);
+    margin: 0 0 2px 0;
+    line-height: 1.3;
+}
+
+.card-subtitle {
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 0 4px 0;
+}
+
+.card-text {
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+    line-height: 1.5;
+    word-break: break-word;
+}

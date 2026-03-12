@@ -1,0 +1,75 @@
+:root {
+    --alert-dialog-bg: #ffffff;
+    --alert-dialog-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    --alert-dialog-text-primary: #111111;
+    --alert-dialog-action-color: #103449;
+    --alert-dialog-font: 'Poppins', sans-serif;
+}
+
+.alert-dialog-backdrop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: var(--alert-dialog-font);
+}
+
+.alert-dialog-container {
+    background-color: var(--alert-dialog-bg);
+    border-radius: 16px;
+    box-shadow: var(--alert-dialog-shadow);
+    width: 480px;
+    max-width: 100%;
+    overflow: hidden;
+    padding: 24px 24px 16px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.alert-dialog-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+}
+
+.alert-dialog-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--alert-dialog-text-primary);
+    line-height: 1.4;
+}
+
+.alert-dialog-message {
+    margin: 0;
+    font-size: 16px;
+    color: var(--alert-dialog-text-primary);
+    line-height: 1.6;
+}
+
+.alert-dialog-actions {
+    display: flex;
+    justify-content: flex-end; /* Keeps the single button on the right */
+    gap: 8px;
+    padding-top: 10px;
+}
+
+.alert-dialog-button {
+    background: none;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--alert-dialog-action-color);
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    text-transform: uppercase;
+}
+
+.alert-dialog-button:hover {
+    background-color: rgba(27, 58, 75, 0.08);
+    border-radius: 10px;
+}

@@ -1,0 +1,156 @@
+:root {
+    --primary-color: #103449;
+    --background-white: #FFFFFF;
+    --table-font-size: 14px;
+    --table-font-weight: 700;
+    --table-family-font: "poppins", sans-serif;
+}
+
+/* ── Masonry Container (CSS Columns approach) ─────────── */
+.masonry {
+    column-count: var(--masonry-cols, 3);
+    column-gap: var(--masonry-gap, 24px);
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* ── Individual Masonry Item Base (Matching .card) ────── */
+.masonry__item {
+    break-inside: avoid; /* Prevents an item from splitting across columns */
+    margin-bottom: var(--masonry-gap, 24px);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.masonry__item:hover {
+    transform: translateY(-4px);
+}
+
+/* ── Theme: Dark (Matches Card) ──────────────── */
+.masonry--theme-dark .masonry__item {
+    background-color: var(--primary-color, #103449);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.masonry--theme-dark .masonry__item:hover {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.masonry--theme-dark .masonry__title {
+    color: var(--background-white, #FFFFFF);
+}
+
+.masonry--theme-dark .masonry__subtitle {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.masonry--theme-dark .masonry__description {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* ── Theme: Light ────────────────────────────── */
+.masonry--theme-light .masonry__item {
+    background-color: var(--background-white, #FFFFFF);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.masonry--theme-light .masonry__item:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.masonry--theme-light .masonry__title {
+    color: var(--primary-color, #103449);
+}
+
+.masonry--theme-light .masonry__subtitle {
+    color: #6b7280;
+}
+
+.masonry--theme-light .masonry__description {
+    color: #374151;
+}
+
+/* ── Parts inside an item ─────────────────────────────── */
+
+.masonry__image-wrapper {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    /* Aspect ratio omitted so images determine variable card height in Masonry */
+}
+
+/* Variant: filled — solid white box */
+.card-image--filled {
+    background-color: var(--background-white, #FFFFFF);
+    border: none;
+}
+
+/* Variant: outlined — white box with visible border */
+.card-image--outlined {
+    background-color: var(--background-white, #FFFFFF);
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+}
+
+.masonry__image {
+    width: 100%;
+    display: block; /* Removes bottom spacing from inline images */
+    object-fit: cover;
+}
+
+.masonry__content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 0 2px;
+}
+
+.masonry__title {
+    font-family: var(--table-family-font);
+    font-size: var(--table-font-size, 14px);
+    font-weight: var(--table-font-weight, 700);
+    margin: 0 0 2px 0;
+    line-height: 1.3;
+}
+
+.masonry__subtitle {
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0 0 4px 0;
+}
+
+.masonry__description {
+    font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+/* ── Responsive adjustments ───────────────────────────── */
+
+@media (max-width: 900px) {
+    .masonry {
+        column-count: 2 !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .masonry {
+        column-count: 1 !important;
+    }
+}

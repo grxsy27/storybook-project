@@ -1,0 +1,48 @@
+.alert-box {
+    display: flex;
+    align-items: center;
+    padding: 16px 24px;
+    border-radius: 12px;
+    min-width: 320px;
+    gap: 16px;
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: white;
+    transition: transform 0.2s ease;
+    cursor: default;
+}
+
+.alert-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.alert-text {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* Success - Bright Cyan */
+.alert-success {
+    background-color: #33ccff;
+}
+
+/* Error - Dark Navy */
+.alert-error {
+    background-color: #1b3a4b;
+}
+
+/* Warning - Light Blue */
+.alert-warning {
+    background-color: #99e6ff;
+}
+
+/* Default - Muted Grey */
+.alert-info {
+    background-color: #8da2ad;
+}
+
+.alert-box:hover {
+    filter: brightness(1.05);
+}

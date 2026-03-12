@@ -1,0 +1,64 @@
+.timeline {
+    display: inline-flex;
+    flex-direction: column;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Each row: dot+line on left, label on right */
+.timeline__entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+/* Track: holds the dot and the dashed line below it */
+.timeline__track {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Dot */
+.timeline__dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.timeline__dot--inactive {
+    background-color: transparent;
+    border: 2px solid #00bcd4;
+}
+
+.timeline__dot--active {
+    background-color: #0d2233;
+    border: none;
+}
+
+/* Dashed vertical connector */
+.timeline__line {
+    width: 2px;
+    height: 44px;
+    border-left: 2px dashed #b0c4cc;
+    margin-top: 2px;
+}
+
+/* Label */
+.timeline__label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-top: 5px;
+    white-space: nowrap;
+}
+
+.timeline__label--inactive {
+    color: #00bcd4;
+}
+
+.timeline__label--active {
+    color: #0d2233;
+}

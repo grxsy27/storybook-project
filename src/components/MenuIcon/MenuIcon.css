@@ -1,0 +1,61 @@
+:root {
+  --icon-color: #000000;
+  --icon-size: 24px;
+  --line-height: 3px;
+}
+
+.menu-icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.line {
+  background-color: var(--icon-color);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* 1. Standard Burger (Left) */
+.icon-burger .line {
+  height: var(--line-height);
+  width: 100%;
+}
+
+/* 2. Aligned/Staggered (Middle Top) */
+.icon-aligned {
+  align-items: flex-end;
+}
+.icon-aligned .line {
+  height: var(--line-height);
+}
+.icon-aligned .dot-1 { width: 60%; }
+.icon-aligned .dot-2 { width: 100%; }
+.icon-aligned .dot-3 { width: 40%; }
+
+/* 3. Vertical Dots (Right) */
+.icon-vertical {
+  align-items: center;
+  height: var(--icon-size);
+}
+.icon-vertical .line {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+/* 4. Horizontal Dots (Bottom Left) */
+.icon-horizontal {
+  flex-direction: row;
+  align-items: center;
+  width: var(--icon-size);
+  height: auto;
+}
+.icon-horizontal .line {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}

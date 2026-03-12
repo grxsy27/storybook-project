@@ -1,0 +1,192 @@
+/* =====================
+   FAB Container
+   ===================== */
+.fi-container {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+/* =====================
+   Main FAB Button
+   ===================== */
+.fi-fab {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    z-index: 10;
+
+    /* Default state: light gray background */
+    background-color: #f0f4f7;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition:
+        background-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.2s ease;
+}
+
+.fi-fab:hover:not(.fi-fab--disabled) {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+}
+
+.fi-fab:active:not(.fi-fab--disabled) {
+    transform: scale(0.97);
+}
+
+/* Open / dark state */
+.fi-fab--open {
+    background-color: #0f2333;
+    box-shadow: 0 4px 16px rgba(15, 35, 51, 0.35);
+    color: #ffffff;
+}
+
+.fi-fab--disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* =====================
+   FAB Icon crossfade
+   ===================== */
+.fi-fab-icon {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease, transform 0.25s ease;
+}
+
+/* Plus icon: visible by default */
+.fi-fab-icon--plus {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+    color: #0f2333;
+}
+
+/* Close icon: hidden by default */
+.fi-fab-icon--close {
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.6);
+    color: #ffffff;
+}
+
+/* When open: swap icons */
+.fi-fab--open .fi-fab-icon--plus {
+    opacity: 0;
+    transform: rotate(90deg) scale(0.6);
+}
+
+.fi-fab--open .fi-fab-icon--close {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+/* =====================
+   Action Stack
+   ===================== */
+.fi-actions {
+    display: flex;
+    flex-direction: column-reverse;
+    /* bottom item = closest to FAB */
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    width: 56px;
+    /* match FAB width so column stays centred */
+
+    /* Hidden by default */
+    pointer-events: none;
+    visibility: hidden;
+}
+
+.fi-actions--open {
+    pointer-events: auto;
+    visibility: visible;
+}
+
+/* =====================
+   Individual Action Item (icon + optional label)
+   ===================== */
+.fi-action-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+    /* Slide-up + fade animation */
+    opacity: 0;
+    transform: translateY(12px);
+    transition:
+        opacity 0.22s ease,
+        transform 0.22s ease;
+}
+
+.fi-actions--open .fi-action-item {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================
+   Action Button (small round icon button)
+   ===================== */
+.fi-action-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background-color: #f0f4f7;
+    color: #0f2333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.13);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    transition:
+        background-color 0.18s ease,
+        box-shadow 0.18s ease,
+        transform 0.15s ease;
+}
+
+.fi-action-btn:hover:not(:disabled) {
+    background-color: #e2eaf0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    transform: scale(1.08);
+}
+
+.fi-action-btn:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+.fi-action-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* =====================
+   Action Label (shown to the left of the button)
+   ===================== */
+.fi-action-label {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a6fb3;
+    white-space: nowrap;
+    background: transparent;
+    padding: 0;
+}

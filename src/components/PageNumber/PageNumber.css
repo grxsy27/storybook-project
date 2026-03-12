@@ -1,0 +1,40 @@
+/* ── Wrapper: lays out buttons in a row ─────────────────────── */
+.storybook-page-number {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ── Each page button ───────────────────────────────────────── */
+.storybook-page-number__btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    background: #ffffff;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.storybook-page-number__btn:hover:not(.storybook-page-number__btn--active) {
+    background: #103449;
+    opacity: 0.5;
+    border-color: #103449;
+    color: #ffffff;
+}
+
+/* ── Active (selected) page ─────────────────────────────────── */
+.storybook-page-number__btn--active {
+    background: #103449;
+    color: #ffffff;
+    border-color: #103449;
+    cursor: default;
+}

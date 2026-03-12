@@ -1,0 +1,157 @@
+/* ── Accordion wrapper ────────────────────────────────────── */
+.storybook-accordion {
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Header button (title + chevron row) ──────────────────── */
+.storybook-accordion__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+
+/* ── Title text ───────────────────────────────────────────── */
+.storybook-accordion__title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #103449;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Chevron icon wrapper ─────────────────────────────────── */
+.storybook-accordion__chevron {
+    display: inline-flex;
+    align-items: center;
+    color: #103449;
+    transform: rotate(180deg);
+    /* Points down (∨) when closed */
+    transition: transform 0.25s ease;
+}
+
+/* Flip chevron to point up (∧) when open */
+.storybook-accordion__chevron--open {
+    transform: rotate(0deg);
+}
+
+/* ── Content area ─────────────────────────────────────────── */
+.storybook-accordion__content {
+    padding: 0 4px 8px 4px;
+}
+
+.storybook-accordion__content-item {
+    margin: 0;
+    padding: 10px 0;
+    font-size: 15px;
+    color: #4b5563;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Divider line ─────────────────────────────────────────── */
+.storybook-accordion__divider {
+    border: none;
+    border-top: 1px solid #d1d5db;
+    margin: 0;
+}
+
+/* ── Disabled state ───────────────────────────────────────── */
+.storybook-accordion--disabled .storybook-accordion__header {
+    cursor: not-allowed;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.storybook-accordion--disabled .storybook-accordion__title,
+.storybook-accordion--disabled .storybook-accordion__chevron {
+    color: #9ca3af;
+}
+
+/* ── Dynamic content editor (shown in stories) ────────────── */
+.acc-editor {
+    margin-top: 24px;
+    padding: 16px;
+    border: 1.5px dashed #a855f7;
+    border-radius: 10px;
+    background: #faf5ff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.acc-editor__label {
+    margin: 0 0 10px 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #7c3aed;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.acc-editor__row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.acc-editor__input {
+    flex: 1;
+    padding: 7px 10px;
+    border: 1.5px solid #d8b4fe;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    color: #1e1b4b;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.acc-editor__input:focus {
+    border-color: #7c3aed;
+}
+
+.acc-editor__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.18s, opacity 0.18s;
+}
+
+.acc-editor__btn--remove {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 7px 10px;
+}
+
+.acc-editor__btn--remove:hover:not(:disabled) {
+    background: #fca5a5;
+}
+
+.acc-editor__btn--remove:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.acc-editor__btn--add {
+    margin-top: 4px;
+    background: #7c3aed;
+    color: #ffffff;
+    width: 100%;
+    justify-content: center;
+}
+
+.acc-editor__btn--add:hover {
+    background: #6d28d9;
+}

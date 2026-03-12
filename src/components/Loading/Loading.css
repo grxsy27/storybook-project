@@ -1,0 +1,30 @@
+.loading-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading-svg {
+    width: 100%;
+    height: 100%;
+    animation: loading-spin 1.2s linear infinite;
+}
+
+.loading-track {
+    fill: none;
+}
+
+.loading-indicator {
+    fill: none;
+    stroke-linecap: round;
+}
+
+@keyframes loading-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

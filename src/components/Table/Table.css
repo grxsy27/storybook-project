@@ -1,0 +1,63 @@
+:root {
+    --primary-color: #103449;
+    /* --secondary-color: 
+    --tertiary-color: */
+    --background-white: #FFFFFF;
+    --accent-color: #27D0FF;
+    --text-color: #0F172A;
+    --false-black: #404040;
+    --gray: #9CA3AF;
+    --primary-gray: #E5E7EB;
+    --table-font-size: 14px;
+    --table-font-weight: 700;
+    --table-family-font: "poppins";
+}
+
+.table-container {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden; /* Ensures the header background doesn't bleed over rounded corners */
+  font-family: var(--table-family-font);
+  font-weight: var(--table-font-weight);
+  width: 100%;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.custom-table thead {
+  background-color: var(--primary-color)
+}
+
+.custom-table th {
+  color: var(--background-white);
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.custom-table td {
+  padding: 16px;
+  color: var(--false-black);
+  font-size: 14px;
+  border-bottom: 1px solid var(--primary-gray);
+}
+
+/* Remove border from the last row to match the image container */
+.custom-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-empty {
+  padding: 20px;
+  text-align: center;
+  color:var(--background-white);
+  border-radius: 10px;   
+  background-color: var(--primary-color);
+  font-family: var(--table-family-font);
+}

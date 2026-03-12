@@ -1,0 +1,164 @@
+/* Button.css */
+
+.storybook-Button {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 800;
+}
+
+/* sizes */
+.storybook-Button--small {
+    font-size: 12px;
+    padding: 6px 12px;
+}
+
+.storybook-Button--medium {
+    font-size: 16px;
+    padding: 6px 24px;
+}
+
+.storybook-Button--large {
+    font-size: 18px;
+    padding: 14px 28px;
+}
+
+/* variants */
+.storybook-Button--Primary {
+    background-color: #103449;
+    color: white;
+    /* transition: background-color 0.1s ease; */
+}
+
+.storybook-Button--Primary:hover {
+    background-color: transparent;
+    color: #103449;
+    /* transform: translateY(-2px); */
+}
+
+.storybook-Button--Primary:active {
+    background-color: #103449;
+    color: white;
+    transform: translateY(1px);
+}
+
+.storybook-Button--Primary:disabled,
+.storybook-Button--Primary:hover:disabled,
+.storybook-Button--Primary:active:disabled {
+    background-color: #F3F4F6;
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.storybook-Button--Secondary {
+    background-color: transparent;
+    color: #333;
+    /* box-shadow: rgba(241, 4, 4, 0.15) 0px 0px 0px 1px inset; */
+    border-color: #103449;
+    border-width: 0.5px;
+    border-style: solid;
+}
+
+.storybook-Button--Secondary:hover {
+    background-color: #103449;
+    color: white;
+    /* transform: translateY(-2px); */
+}
+
+/* === Pill Variant === */
+.storybook-Button--Pill {
+    background-color: #103449;
+    color: white;
+    border-radius: 40px;
+    transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.storybook-Button--Pill:hover {
+    background-color: white;
+    color: #103449;
+}
+
+.storybook-Button--Pill:active {
+    background-color: #103449;
+    color: white;
+    transform: translateY(1px);
+}
+
+.storybook-Button--Pill:disabled,
+.storybook-Button--Pill:hover:disabled,
+.storybook-Button--Pill:active:disabled {
+    background-color: #000000, opacity 0.1;
+    color: #9CA3AF;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+
+/* 
+.storybook-Button--Ghost {
+    background-color: transparent;
+    color: #333;
+    border: none;
+} */
+
+
+/* === Ghost / Text-only Variant === */
+.storybook-Button--Ghost {
+    background-color: transparent;
+    border: none;
+    color: #103449;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    padding-left: 0;
+    padding-right: 0;
+    text-transform: uppercase;
+    transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+/* Ghost: Hover — cyan/teal text */
+.storybook-Button--Ghost:not(:disabled):hover {
+    color: #27D0FF;
+    background-color: transparent;
+}
+
+/* Ghost: Pressed — cyan, slightly dim */
+.storybook-Button--Ghost:not(:disabled):active {
+    color: #27D0FF;
+    opacity: 0.7;
+    background-color: transparent;
+}
+
+/* Ghost: Disabled — muted gray */
+.storybook-Button--Ghost:disabled,
+.storybook-Button--Ghost.storybook-Button--Disabled {
+    color: #9ca3af;
+    background-color: transparent;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* disabled */
+.storybook-Button--Disabled {
+    background-color: #F3F4F6;
+    /* opacity: 0.6; */
+    color: gray;
+    cursor: not-allowed;
+}
+
+.storybook-Button--Disabled:hover {
+    background-color: #F3F4F6;
+    /* opacity: 0.6; */
+    color: gray;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.storybook-Button--Numeral {
+    background-color: #103449;
+    color: white;
+    transition: background-color 0.1s ease;
+}

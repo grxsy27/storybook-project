@@ -1,0 +1,214 @@
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #ffffff;
+    border-right: 1px solid #ebebeb;
+    overflow: hidden;
+    transition: width 0.25s ease;
+    /* font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; */
+    font-family: 'Poppins', sans-serif;
+}
+
+.side-nav--open {
+    width: 240px;
+}
+
+.side-nav--closed {
+    width: 56px;
+}
+
+/* Toggle button */
+.side-nav__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    color: #555;
+    align-self: flex-end;
+    transition: color 0.15s ease;
+}
+
+.side-nav__toggle:hover {
+    color: #111;
+}
+
+.toggle-double {
+    display: flex;
+    gap: 0px;
+    opacity: 0.6;
+}
+
+/* Search bar */
+.side-nav__search {
+    position: relative;
+    margin: 4px 12px 8px 12px;
+}
+
+.side-nav__search-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 7px 32px 7px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #333;
+    outline: none;
+    background-color: #fafafa;
+    transition: border-color 0.15s ease;
+}
+
+.side-nav__search-input:focus {
+    border-color: #aaa;
+    background-color: #fff;
+}
+
+.side-nav__search-input::placeholder {
+    color: #aaa;
+}
+
+.side-nav__search-icon {
+    position: absolute;
+    right: 9px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+    display: flex;
+    align-items: center;
+    pointer-events: none;
+}
+
+/* Section label */
+.side-nav__section-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px 10px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #444;
+    letter-spacing: 0.01em;
+}
+
+/* Nav list */
+.side-nav__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.side-nav__list::-webkit-scrollbar {
+    width: 4px;
+}
+
+.side-nav__list::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 4px;
+}
+
+/* Nav item button */
+.side-nav__item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 9px 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #444;
+    font-size: 13.5px;
+    font-family: inherit;
+    text-align: left;
+    border-radius: 0;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    white-space: nowrap;
+}
+
+.side-nav__item:hover {
+    background-color: #103449;
+    color: white;
+}
+
+.side-nav__item--active {
+    color: #111;
+    font-weight: 500;
+}
+
+/* Closed state — center icons */
+.side-nav--closed .side-nav__item {
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.side-nav__icon {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    color: inherit;
+}
+
+.side-nav__label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ── Dark mode ─────────────────────────────────────────────── */
+.side-nav--dark {
+    background-color: #0d2233;
+    border-right-color: #1a3448;
+}
+
+.side-nav--dark .side-nav__toggle {
+    color: #8aabb8;
+}
+
+.side-nav--dark .side-nav__toggle:hover {
+    color: #ffffff;
+}
+
+.side-nav--dark .side-nav__search-input {
+    background-color: #122d3f;
+    border-color: #1e4158;
+    color: #cfe3ed;
+}
+
+.side-nav--dark .side-nav__search-input::placeholder {
+    color: #5a8499;
+}
+
+.side-nav--dark .side-nav__search-input:focus {
+    border-color: #3d7ea6;
+    background-color: #143247;
+}
+
+.side-nav--dark .side-nav__search-icon {
+    color: #5a8499;
+}
+
+.side-nav--dark .side-nav__section-label {
+    color: #7aaabb;
+}
+
+.side-nav--dark .side-nav__list::-webkit-scrollbar-thumb {
+    background: #1e4158;
+}
+
+.side-nav--dark .side-nav__item {
+    color: #a8c8d8;
+}
+
+.side-nav--dark .side-nav__item:hover {
+    background-color: white;
+    color: #103449;
+}
+
+.side-nav--dark .side-nav__item--active {
+    color: #ffffff;
+    font-weight: 600;
+}

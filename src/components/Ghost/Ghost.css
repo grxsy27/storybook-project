@@ -1,0 +1,55 @@
+.storybook-Ghost {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    font-weight: 800;
+    background-color: transparent;
+    border: none;
+    color: #103449;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+.storybook-Ghost--small {
+    font-size: 12px;
+    padding: 6px 12px;
+}
+
+.storybook-Ghost--medium {
+    font-size: 16px;
+    padding: 6px 24px;
+}
+
+.storybook-Ghost--large {
+    font-size: 18px;
+    padding: 14px 28px;
+}
+
+/* 
+.storybook-Ghost:active {
+    color: #103449;
+    background-color: #F1F5F9;
+    border-radius: 10px;
+} */
+
+.storybook-Ghost:not(:disabled):hover {
+    color: #103449;
+    background-color: #F1F5F9;
+    border-radius: 10px;
+}
+
+.storybook-Ghost:not(:disabled):active {
+    color: #103449;
+    opacity: 0.7;
+    background-color: transparent;
+}
+
+/* Ghost: Disabled — muted gray */
+.storybook-Ghost:disabled,
+.storybook-Ghost.storybook-Ghost--Disabled {
+    color: #9ca3af;
+    background-color: transparent;
+    cursor: not-allowed;
+    opacity: 1;
+}

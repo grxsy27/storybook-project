@@ -1,0 +1,171 @@
+/* ── Base wrapper ─────────────────────────────────────── */
+.storybook-dropdown {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+    width: 220px;
+}
+
+.storybook-dropdown--rounded{
+    border-radius: 30px;
+}
+
+/* ── Trigger button ───────────────────────────────────── */
+.storybook-dropdown__trigger {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 0;
+    overflow: hidden;
+    font-family: inherit;
+    transition: opacity 0.15s ease;
+}
+
+.storybook-dropdown__label {
+    flex: 1;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0 16px;
+    white-space: nowrap;
+}
+
+/* Thin vertical divider between label and chevron */
+.storybook-dropdown__divider {
+    width: 1px;
+    height: 100%;
+    flex-shrink: 0;
+}
+
+.storybook-dropdown__chevron {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    flex-shrink: 0;
+}
+
+/* ── PRIMARY variant — navy filled ────────────────────── */
+.storybook-dropdown--primary .storybook-dropdown__trigger {
+    background-color: #103449;
+    color: #ffffff;
+}
+
+.storybook-dropdown--primary .storybook-dropdown__divider {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.storybook-dropdown--primary .storybook-dropdown__chevron svg {
+    stroke: #ffffff;
+}
+
+/* Primary: open state (same navy, just to confirm open) */
+.storybook-dropdown--primary.storybook-dropdown--open .storybook-dropdown__trigger {
+    background-color: #103449;
+}
+
+/* Primary: disabled state */
+.storybook-dropdown--primary.storybook-dropdown--disabled .storybook-dropdown__trigger {
+    background-color: #d9d9d9;
+    color: #a0a0a0;
+    cursor: not-allowed;
+}
+
+.storybook-dropdown--primary.storybook-dropdown--disabled .storybook-dropdown__divider {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.storybook-dropdown--primary.storybook-dropdown--disabled .storybook-dropdown__chevron svg {
+    stroke: #a0a0a0;
+}
+
+/* ── SECONDARY variant — outline ──────────────────────── */
+.storybook-dropdown--secondary .storybook-dropdown__trigger {
+    background-color: #ffffff;
+    color: #103449;
+    border: 2px solid #103449;
+    font-weight: 900;
+}
+
+.storybook-dropdown--secondary .storybook-dropdown__divider {
+    background-color: #103449;
+}
+
+.storybook-dropdown--secondary .storybook-dropdown__chevron svg {
+    stroke: #103449;
+}
+
+/* Secondary: open state */
+.storybook-dropdown--secondary.storybook-dropdown--open .storybook-dropdown__trigger {
+    background-color: #ffffff;
+    border-color: #103449;
+}
+
+/* Secondary: disabled state */
+.storybook-dropdown--secondary.storybook-dropdown--disabled .storybook-dropdown__trigger {
+    background-color: #ffffff;
+    color: #b0b0b0;
+    border-color: #d0d0d0;
+    cursor: not-allowed;
+}
+
+.storybook-dropdown--secondary.storybook-dropdown--disabled .storybook-dropdown__divider {
+    background-color: #d0d0d0;
+}
+
+.storybook-dropdown--secondary.storybook-dropdown--disabled .storybook-dropdown__chevron svg {
+    stroke: #b0b0b0;
+}
+
+/* ── Dropdown menu ────────────────────────────────────── */
+.storybook-dropdown__menu {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    width: 100%;
+    max-height: 160px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    margin: px;
+    padding: 4px 0;
+    z-index: 100;
+}
+
+/* Custom scrollbar */
+.storybook-dropdown__menu::-webkit-scrollbar {
+    width: 6px;
+}
+
+.storybook-dropdown__menu::-webkit-scrollbar-track {
+    background: #f5f5f5;
+    border-radius: 3px;
+}
+
+.storybook-dropdown__menu::-webkit-scrollbar-thumb {
+    background: #c0c0c0;
+    border-radius: 3px;
+}
+
+.storybook-dropdown__item {
+    padding: 10px 16px;
+    font-size: 14px;
+    color: #1a1a1a;
+    cursor: pointer;
+    transition: background 0.1s ease;
+}
+
+.storybook-dropdown__item:hover {
+    color: #27D0FF;
+    font-weight: 700;
+}
