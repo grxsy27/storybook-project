@@ -1,63 +1,63 @@
-/* === Base Checkbox === */
+
 .storybook-Checkbox {
-    /* Reset native appearance */
+    
     -webkit-appearance: none;
     appearance: none;
 
-    /* Sizing & shape */
+    
     width: 24px;
     height: 24px;
     border-radius: 4px;
     flex-shrink: 0;
 
-    /* Default: white fill, thick dark navy border */
+    
     border: 1px solid #0f2333;
     background-color: #ffffff;
 
-    /* Layout for the checkmark */
+    
     display: inline-grid;
     place-content: center;
 
-    /* Interaction */
+    
     cursor: pointer;
 
-    /* Smooth transitions */
+    
     transition:
         background-color 0.15s ease,
         border-color 0.15s ease,
         opacity 0.15s ease;
 }
 
-/* Checkmark drawn via a pseudo-element */
+
 .storybook-Checkbox::before {
     content: '';
     width: 12px;
     height: 7px;
 
-    /* Rotated L-shape forms the checkmark */
+    
     border-left: 2.5px solid #ffffff;
     border-bottom: 2.5px solid #ffffff;
     transform: rotate(-45deg) translate(1px, -1px);
 
-    /* Hidden by default */
+    
     opacity: 0;
     transform-origin: center;
     transition: opacity 0.12s ease;
 }
 
-/* === Hover State (unchecked) === */
+
 .storybook-Checkbox:not(.storybook-Checkbox--Checked):not(.storybook-Checkbox--Disabled):hover {
     border-color: #103449;
     background-color: #f0f4f7;
 }
 
-/* Focus state (keyboard nav) */
+
 .storybook-Checkbox:focus-visible {
     outline: none;
     border-color: #103449;
 }
 
-/* === Checked State (resting — teal-gray) === */
+
 .storybook-Checkbox--Checked {
     background-color: #5b7a8a;
     border-color: #5b7a8a;
@@ -67,14 +67,14 @@
     opacity: 1;
 }
 
-/* Hover on checked checkbox — same teal-gray, slight dim */
+
 .storybook-Checkbox--Checked:not(.storybook-Checkbox--Disabled):hover {
     background-color: #5b7a8a;
     border-color: #5b7a8a;
     opacity: 0.85;
 }
 
-/* Pressed / Active — dark navy */
+
 .storybook-Checkbox--Checked:not(.storybook-Checkbox--Disabled):active,
 .storybook-Checkbox--Pressed {
     background-color: #103449;
@@ -82,14 +82,14 @@
     opacity: 1;
 }
 
-/* === Indeterminate State (dash) === */
+
 .storybook-Checkbox--Indeterminate {
     background-color: #5b7a8a;
     border-color: #5b7a8a;
 }
 
 .storybook-Checkbox--Indeterminate::before {
-    /* Flat horizontal dash instead of checkmark */
+    
     width: 12px;
     height: 0px;
     border-left: none;
@@ -105,7 +105,7 @@
     opacity: 0.85;
 }
 
-/* Disabled + Indeterminate */
+
 .storybook-Checkbox--Indeterminate.storybook-Checkbox--Disabled {
     background-color: #c5c9ce;
     border-color: #c5c9ce;
@@ -115,7 +115,7 @@
     border-top-color: #8e9399;
 }
 
-/* === Disabled State === */
+
 .storybook-Checkbox--Disabled {
     border-color: #c5c9ce;
     background-color: #dde0e3;
@@ -128,7 +128,7 @@
     background-color: #dde0e3;
 }
 
-/* Disabled + Checked: muted gray fill, gray checkmark */
+
 .storybook-Checkbox--Checked.storybook-Checkbox--Disabled {
     background-color: #c5c9ce;
     border-color: #c5c9ce;
@@ -139,7 +139,7 @@
     border-bottom-color: #8e9399;
 }
 
-/* === Label Variant === */
+
 .storybook-Checkbox-Wrapper {
     display: inline-flex;
     align-items: center;
@@ -156,7 +156,7 @@
     line-height: 1;
 }
 
-/* Disabled wrapper: dim label text, block pointer */
+
 .storybook-Checkbox-Wrapper--Disabled {
     cursor: not-allowed;
 }

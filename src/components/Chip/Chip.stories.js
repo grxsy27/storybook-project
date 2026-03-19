@@ -21,9 +21,6 @@ export default {
     },
 };
 
-// ── Stories ────────────────────────────────────────────────
-
-// Dark navy chip — hover to see cyan, click to see pressed
 export const Primary = {
     args: {
         label: "Click here",
@@ -32,7 +29,6 @@ export const Primary = {
     },
 };
 
-// Grey chip — hover darkens it, click presses it
 export const Secondary = {
     args: {
         label: "Click here",
@@ -41,7 +37,6 @@ export const Secondary = {
     },
 };
 
-// Transparent chip with border — hover fills it with navy
 export const Outline = {
     args: {
         label: "Click here",
@@ -50,7 +45,6 @@ export const Outline = {
     },
 };
 
-// Greyed out chip — no hover or click interaction
 export const Disabled = {
     args: {
         label: "Click here",

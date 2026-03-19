@@ -11,7 +11,7 @@
     --table-family-font: "poppins";
 }
 .card {
-    /* background: rgba(255, 255, 255, 0.1); */
+    
     background-color: var(--primary-color);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -27,9 +27,7 @@
     box-sizing: border-box;
 }
 
-/* =====================
-   Size Variants
-   ===================== */
+
 .card--size-small {
     width: 240px;
 }
@@ -42,9 +40,7 @@
     width: 360px;
 }
 
-/* =====================
-   Image placeholder
-   ===================== */
+
 .card-image {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -57,13 +53,13 @@
     flex-shrink: 0;
 }
 
-/* Variant: filled — solid white box */
+
 .card-image--filled {
     background-color: var(--background-white);
     border: none;
 }
 
-/* Variant: outlined — white box with visible border */
+
 .card-image--outlined {
     background-color: var(--background-white);
     border: 1.5px solid rgba(255, 255, 255, 0.4);
@@ -73,9 +69,7 @@
     display: none;
 }
 
-/* =====================
-   Card body text
-   ===================== */
+
 .card-body {
     display: flex;
     flex-direction: column;

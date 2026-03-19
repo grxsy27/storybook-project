@@ -13,13 +13,10 @@ export const Checkbox = ({
     const [isChecked, setIsChecked] = useState(initialChecked);
     const [isPressed, setIsPressed] = useState(false);
 
-    // Sync internal state when the `checked` prop changes externally
-    // (e.g. Storybook controls panel toggling the boolean)
     useEffect(() => {
         setIsChecked(initialChecked);
     }, [initialChecked]);
 
-    // The indeterminate state can only be set via the DOM property, not via HTML attribute
     useEffect(() => {
         if (inputRef.current) {
             inputRef.current.indeterminate = indeterminate;
