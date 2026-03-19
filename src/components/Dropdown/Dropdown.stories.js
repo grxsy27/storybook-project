@@ -39,8 +39,6 @@ const sampleOptions = [
     { label: "Option data" },
 ];
 
-/* ── PRIMARY STORIES ─────────────────────────────────── */
-
 export const PrimaryDefault = {
     name: "Primary / Default",
     args: {
@@ -81,7 +79,6 @@ export const PrimaryRounded ={
         rounded: true,
     }
 }
-/* ── SECONDARY STORIES ───────────────────────────────── */
 
 export const SecondaryDefault = {
     name: "Secondary / Default",
@@ -115,8 +112,6 @@ export const SecondaryDisabled = {
         defaultOpen: false,
     },
 };
-
-/* ── PREVIEW — both rows inside purple dashed boxes ─── */
 
 const boxStyle = {
     border: "2px dashed #a855f7",

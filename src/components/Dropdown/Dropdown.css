@@ -1,4 +1,4 @@
-/* ── Base wrapper ─────────────────────────────────────── */
+
 .storybook-dropdown {
     position: relative;
     display: inline-flex;
@@ -11,7 +11,7 @@
     border-radius: 30px;
 }
 
-/* ── Trigger button ───────────────────────────────────── */
+
 .storybook-dropdown__trigger {
     display: flex;
     align-items: center;
@@ -37,7 +37,7 @@
     white-space: nowrap;
 }
 
-/* Thin vertical divider between label and chevron */
+
 .storybook-dropdown__divider {
     width: 1px;
     height: 100%;
@@ -52,7 +52,7 @@
     flex-shrink: 0;
 }
 
-/* ── PRIMARY variant — navy filled ────────────────────── */
+
 .storybook-dropdown--primary .storybook-dropdown__trigger {
     background-color: #103449;
     color: #ffffff;
@@ -66,12 +66,12 @@
     stroke: #ffffff;
 }
 
-/* Primary: open state (same navy, just to confirm open) */
+
 .storybook-dropdown--primary.storybook-dropdown--open .storybook-dropdown__trigger {
     background-color: #103449;
 }
 
-/* Primary: disabled state */
+
 .storybook-dropdown--primary.storybook-dropdown--disabled .storybook-dropdown__trigger {
     background-color: #d9d9d9;
     color: #a0a0a0;
@@ -86,7 +86,7 @@
     stroke: #a0a0a0;
 }
 
-/* ── SECONDARY variant — outline ──────────────────────── */
+
 .storybook-dropdown--secondary .storybook-dropdown__trigger {
     background-color: #ffffff;
     color: #103449;
@@ -102,13 +102,13 @@
     stroke: #103449;
 }
 
-/* Secondary: open state */
+
 .storybook-dropdown--secondary.storybook-dropdown--open .storybook-dropdown__trigger {
     background-color: #ffffff;
     border-color: #103449;
 }
 
-/* Secondary: disabled state */
+
 .storybook-dropdown--secondary.storybook-dropdown--disabled .storybook-dropdown__trigger {
     background-color: #ffffff;
     color: #b0b0b0;
@@ -124,7 +124,7 @@
     stroke: #b0b0b0;
 }
 
-/* ── Dropdown menu ────────────────────────────────────── */
+
 .storybook-dropdown__menu {
     position: absolute;
     top: calc(100% + 2px);
@@ -142,7 +142,7 @@
     z-index: 100;
 }
 
-/* Custom scrollbar */
+
 .storybook-dropdown__menu::-webkit-scrollbar {
     width: 6px;
 }

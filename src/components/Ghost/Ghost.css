@@ -26,12 +26,7 @@
     padding: 14px 28px;
 }
 
-/* 
-.storybook-Ghost:active {
-    color: #103449;
-    background-color: #F1F5F9;
-    border-radius: 10px;
-} */
+
 
 .storybook-Ghost:not(:disabled):hover {
     color: #103449;
@@ -45,7 +40,7 @@
     background-color: transparent;
 }
 
-/* Ghost: Disabled — muted gray */
+
 .storybook-Ghost:disabled,
 .storybook-Ghost.storybook-Ghost--Disabled {
     color: #9ca3af;

@@ -1,8 +1,6 @@
 import { FloatingIcon } from './FloatingIcon';
 import { fn } from 'storybook/test';
 
-// Icons are passed as string keys — the component resolves them internally.
-// This keeps the .js stories file free of any JSX (which Vite won't transform in .js files).
 var defaultOptions = [
     { icon: 'upload', onClick: fn() },
     { icon: 'print', onClick: fn() },

@@ -35,7 +35,7 @@ export const Dropdown = ({
         : isOpen
             ? "storybook-dropdown--open"
             : "";
-            
+
     const roundedClass = rounded ? "storybook-dropdown--rounded" : "";
 
     return (

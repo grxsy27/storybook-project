@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './FloatingIcon.css';
 
-/* ── Built-in icon set ─────────────────────────────────────────── */
 const UploadIcon = () => (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
@@ -36,7 +35,6 @@ const LayersIcon = () => (
 
 const ICONS = { upload: UploadIcon, print: PrintIcon, save: SaveIcon, layers: LayersIcon };
 
-/* ── FloatingIcon Component ────────────────────────────────────── */
 export const FloatingIcon = ({
     options = [],
     disabled = false,
@@ -61,7 +59,7 @@ export const FloatingIcon = ({
 
     return (
         <div className="fi-container" ref={ref}>
-            {/* Action stack — slides up when open */}
+            {}
             <div className={`fi-actions ${isOpen ? 'fi-actions--open' : ''}`}>
                 {options.map((opt, i) => {
                     const Icon = typeof opt.icon === 'string' ? ICONS[opt.icon] : null;
@@ -91,7 +89,7 @@ export const FloatingIcon = ({
                 })}
             </div>
 
-            {/* Main FAB toggle */}
+            {}
             <button
                 className={`fi-fab ${isOpen ? 'fi-fab--open' : ''} ${disabled ? 'fi-fab--disabled' : ''}`}
                 onClick={toggle}
