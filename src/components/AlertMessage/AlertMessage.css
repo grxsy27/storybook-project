@@ -23,22 +23,22 @@
     font-weight: 500;
 }
 
-/* Success - Bright Cyan */
+
 .alert-success {
     background-color: #33ccff;
 }
 
-/* Error - Dark Navy */
+
 .alert-error {
     background-color: #1b3a4b;
 }
 
-/* Warning - Light Blue */
+
 .alert-warning {
     background-color: #99e6ff;
 }
 
-/* Default - Muted Grey */
+
 .alert-info {
     background-color: #8da2ad;
 }

@@ -16,7 +16,7 @@ const IconClose = () => (
 
 export const AlertMessage = ({ message = "Alert Message", variant = "success", backgroundColor }) => {
     const customStyle = backgroundColor ? { backgroundColor } : {};
-    
+
     return (
         <div className={`alert-box alert-${variant}`} style={customStyle}>
             <div className="alert-icon">

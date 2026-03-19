@@ -2,7 +2,7 @@
     --alert-dialog-bg: #ffffff;
     --alert-dialog-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     --alert-dialog-text-primary: #111111;
-    --alert-dialog-action-color: #1b3a4b; /* Dark, slate-like teal from reference */
+    --alert-dialog-action-color: #1b3a4b; 
     --alert-dialog-font: 'Inter', -apple-system, sans-serif;
 }
 
@@ -16,7 +16,7 @@
 
 .alert-dialog-container {
     background-color: var(--alert-dialog-bg);
-    border-radius: 16px; /* Rounded corners match reference */
+    border-radius: 16px;
     box-shadow: var(--alert-dialog-shadow);
     width: 480px;
     max-width: 100%;
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
-    text-align: center; /* Main body text is centered in reference */
+    text-align: center; 
 }
 
 .alert-dialog-title {
@@ -53,7 +53,7 @@
 
 .alert-dialog-actions {
     display: flex;
-    justify-content: flex-end; /* Buttons are right-aligned */
+    justify-content: flex-end; 
     gap: 8px;
     padding-top: 10px;
 }
@@ -68,11 +68,11 @@
     color: var(--alert-dialog-action-color);
     border-radius: 4px;
     transition: background-color 0.2s;
-    text-transform: uppercase; /* Text-based buttons usually use uppercase in this style */
+    text-transform: uppercase; 
 }
 
 .alert-dialog-button:hover {
-    background-color: rgba(27, 58, 75, 0.08); /* Faint hover state using the text color */
+    background-color: rgba(27, 58, 75, 0.08); 
 }
 
 .alert-dialog-button:active {
