@@ -1,10 +1,10 @@
-/* ── Accordion wrapper ────────────────────────────────────── */
+
 .storybook-accordion {
     width: 100%;
     font-family: 'Poppins', sans-serif;
 }
 
-/* ── Header button (title + chevron row) ──────────────────── */
+
 .storybook-accordion__header {
     display: flex;
     align-items: center;
@@ -17,7 +17,7 @@
     text-align: left;
 }
 
-/* ── Title text ───────────────────────────────────────────── */
+
 .storybook-accordion__title {
     font-size: 17px;
     font-weight: 700;
@@ -25,22 +25,20 @@
     font-family: 'Poppins', sans-serif;
 }
 
-/* ── Chevron icon wrapper ─────────────────────────────────── */
+
 .storybook-accordion__chevron {
     display: inline-flex;
     align-items: center;
     color: #103449;
     transform: rotate(180deg);
-    /* Points down (∨) when closed */
     transition: transform 0.25s ease;
 }
 
-/* Flip chevron to point up (∧) when open */
 .storybook-accordion__chevron--open {
     transform: rotate(0deg);
 }
 
-/* ── Content area ─────────────────────────────────────────── */
+
 .storybook-accordion__content {
     padding: 0 4px 8px 4px;
 }
@@ -53,14 +51,14 @@
     font-family: 'Poppins', sans-serif;
 }
 
-/* ── Divider line ─────────────────────────────────────────── */
+
 .storybook-accordion__divider {
     border: none;
     border-top: 1px solid #d1d5db;
     margin: 0;
 }
 
-/* ── Disabled state ───────────────────────────────────────── */
+
 .storybook-accordion--disabled .storybook-accordion__header {
     cursor: not-allowed;
     opacity: 0.5;
@@ -72,7 +70,7 @@
     color: #9ca3af;
 }
 
-/* ── Dynamic content editor (shown in stories) ────────────── */
+
 .acc-editor {
     margin-top: 24px;
     padding: 16px;

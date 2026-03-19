@@ -34,10 +34,6 @@ export default {
     },
 };
 
-/* Merge contentCount + content array:
-   - If count > content.length → pad with default text
-   - If count < content.length → slice to count
-*/
 function buildContent(args) {
     var base = Array.isArray(args.content) ? args.content.slice() : ['Accordion content'];
     var count = Math.max(1, args.contentCount || base.length);
@@ -57,7 +53,6 @@ function renderAccordion(args) {
     });
 }
 
-/* ── Closed by default ── */
 export const Closed = {
     render: renderAccordion,
     args: {
@@ -69,7 +64,6 @@ export const Closed = {
     },
 };
 
-/* ── Open by default ── */
 export const Open = {
     render: renderAccordion,
     args: {
@@ -81,7 +75,6 @@ export const Open = {
     },
 };
 
-/* ── Disabled ── */
 export const Disabled = {
     render: renderAccordion,
     args: {
@@ -93,7 +86,6 @@ export const Disabled = {
     },
 };
 
-/* ── Preview — two accordions side by side ── */
 export const Preview = {
     render: function () {
         return React.createElement(

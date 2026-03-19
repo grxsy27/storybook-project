@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import './Accordion.css';
 
-// Chevron SVG — rotated via CSS to point up or down
 const ChevronIcon = () => (
     <svg
         width="18"
@@ -30,13 +29,12 @@ export const Accordion = ({
         if (!disabled) setIsOpen((prev) => !prev);
     };
 
-    // Support content as a string or array of strings
     const contentItems = Array.isArray(content) ? content : [content];
 
     return (
         <div className={`storybook-accordion${disabled ? ' storybook-accordion--disabled' : ''}`}>
 
-            {/* Header row: title on the left, chevron on the right */}
+            {}
             <button
                 className="storybook-accordion__header"
                 onClick={handleToggle}
@@ -50,7 +48,7 @@ export const Accordion = ({
                 </span>
             </button>
 
-            {/* Content — only rendered when isOpen is true */}
+            {}
             {isOpen && (
                 <div className="storybook-accordion__content">
                     {contentItems.map((item, index) => (
@@ -59,7 +57,7 @@ export const Accordion = ({
                 </div>
             )}
 
-            {/* Divider line at the bottom of each item */}
+            {}
             <hr className="storybook-accordion__divider" />
         </div>
     );
