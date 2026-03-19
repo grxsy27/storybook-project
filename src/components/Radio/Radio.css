@@ -39,14 +39,14 @@
     transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Hover Unchecked - shows inner dot */
+
 .storybook-Radio-Wrapper:hover .storybook-Radio:not(.storybook-Radio--Disabled) .storybook-Radio-Thumb:before,
 .storybook-Radio--Pressed:not(.storybook-Radio--Disabled) .storybook-Radio-Thumb:before {
     transform: translate(-50%, -50%) scale(1);
     opacity: 50%;
 }
 
-/* Checked State */
+
 .storybook-Radio input:checked+.storybook-Radio-Thumb {
     border-color: #103449;
 }
@@ -57,7 +57,7 @@
     opacity: 1;
 }
 
-/* Disabled State */
+
 .storybook-Radio--Disabled {
     cursor: not-allowed;
 }

@@ -8,9 +8,7 @@ const Bone = ({className = '', style = {}}) => (
 export const InsideForm = () => {
     return (
         <div className="inside-form-modal">
-            {/* <Bone className="inside-form-heading-pill"/>
-            <Bone className="inside-form-row-bar"/>
-            <Bone className="inside-form-row-bar"/> */}
+            {}
             <div className='inside-form-topbar'>
                 <Bone className= "inside-form-heading-pill"/>
                 <Bone className= "inside-form-close-dot"/>

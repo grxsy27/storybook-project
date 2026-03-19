@@ -6,7 +6,7 @@
     border-right: 1px solid #ebebeb;
     overflow: hidden;
     transition: width 0.25s ease;
-    /* font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; */
+    
     font-family: 'Poppins', sans-serif;
 }
 
@@ -18,7 +18,7 @@
     width: 56px;
 }
 
-/* Toggle button */
+
 .side-nav__toggle {
     display: flex;
     align-items: center;
@@ -42,7 +42,7 @@
     opacity: 0.6;
 }
 
-/* Search bar */
+
 .side-nav__search {
     position: relative;
     margin: 4px 12px 8px 12px;
@@ -81,7 +81,7 @@
     pointer-events: none;
 }
 
-/* Section label */
+
 .side-nav__section-label {
     display: flex;
     align-items: center;
@@ -93,7 +93,7 @@
     letter-spacing: 0.01em;
 }
 
-/* Nav list */
+
 .side-nav__list {
     list-style: none;
     padding: 0;
@@ -111,7 +111,7 @@
     border-radius: 4px;
 }
 
-/* Nav item button */
+
 .side-nav__item {
     display: flex;
     align-items: center;
@@ -140,7 +140,7 @@
     font-weight: 500;
 }
 
-/* Closed state — center icons */
+
 .side-nav--closed .side-nav__item {
     justify-content: center;
     padding: 10px 0;
@@ -158,7 +158,7 @@
     text-overflow: ellipsis;
 }
 
-/* ── Dark mode ─────────────────────────────────────────────── */
+
 .side-nav--dark {
     background-color: #0d2233;
     border-right-color: #1a3448;

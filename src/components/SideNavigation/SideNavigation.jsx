@@ -113,7 +113,7 @@ export const SideNavigation = ({ defaultOpen = true, darkMode = false }) => {
 
     return (
         <nav className={`side-nav ${isOpen ? 'side-nav--open' : 'side-nav--closed'} ${darkMode ? 'side-nav--dark' : ''}`}>
-            {/* Toggle button */}
+            {}
             <button className="side-nav__toggle" onClick={() => setIsOpen(!isOpen)}>
                 {isOpen ? (
                     <span className="toggle-double">{icons.chevronLeft}{icons.chevronLeft}</span>
@@ -122,7 +122,7 @@ export const SideNavigation = ({ defaultOpen = true, darkMode = false }) => {
                 )}
             </button>
 
-            {/* Search bar — only when open */}
+            {}
             {isOpen && (
                 <div className="side-nav__search">
                     <input type="text" placeholder="Search" className="side-nav__search-input" />
@@ -130,14 +130,14 @@ export const SideNavigation = ({ defaultOpen = true, darkMode = false }) => {
                 </div>
             )}
 
-            {/* Favorite Searches label — only when open */}
+            {}
             {isOpen && (
                 <div className="side-nav__section-label">
                     Favorite Searches {icons.chevronDown}
                 </div>
             )}
 
-            {/* Nav items */}
+            {}
             <ul className="side-nav__list">
                 {navItems.map((item) => (
                     <li key={item.label}>

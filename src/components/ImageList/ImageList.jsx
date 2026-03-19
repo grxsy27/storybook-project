@@ -5,27 +5,26 @@ export const ImageList = ({
     items = [],
     columns = 3,
     gap = 24,
-    variant = 'standard', // 'standard' or 'woven'
-    imageVariant = 'filled', // 'filled' or 'outlined' (matches Card)
-    theme = 'dark' // 'dark' or 'light'
+    variant = 'standard',
+    imageVariant = 'filled',
+    theme = 'dark'
 }) => {
-    // Determine the max columns and gap for the CSS grid
+
     const style = {
         '--image-list-cols': columns,
         '--image-list-gap': `${gap}px`
     };
 
-    // Fallback if no items provided
     const displayItems = items.length > 0 ? items : getDefaultItems();
 
     return (
         <div className={`image-list image-list--${variant} image-list--theme-${theme}`} style={style}>
             {displayItems.map((item, index) => (
                 <div key={index} className={`image-list__item card-image--${imageVariant}`}>
-                    <img 
-                        src={item.image} 
-                        alt={item.title || `Cat ${index}`} 
-                        className="image-list__image" 
+                    <img
+                        src={item.image}
+                        alt={item.title || `Cat ${index}`}
+                        className="image-list__image"
                     />
                     {item.title && (
                         <div className="image-list__overlay">
@@ -38,7 +37,6 @@ export const ImageList = ({
     );
 };
 
-// Default items explicitly populated with beautiful cat pictures
 function getDefaultItems() {
     return [
         {

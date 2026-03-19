@@ -4,12 +4,12 @@ import './Loading.css';
 export const Loading = ({ size = 64, strokeWidth = 6, color = '#33ccff', trackColor = '#e2e2e2' }) => {
     const radius = 20;
     const circumference = 2 * Math.PI * radius;
-    const dashOffset = circumference * 0.75; // shows ~75% arc
+    const dashOffset = circumference * 0.75;
 
     return (
         <div className="loading-container" style={{ width: size, height: size }}>
             <svg viewBox="0 0 50 50" className="loading-svg">
-                {/* Background track */}
+                {}
                 <circle
                     className="loading-track"
                     cx="25"
@@ -18,7 +18,7 @@ export const Loading = ({ size = 64, strokeWidth = 6, color = '#33ccff', trackCo
                     strokeWidth={strokeWidth}
                     stroke={trackColor}
                 />
-                {/* Spinning arc */}
+                {}
                 <circle
                     className="loading-indicator"
                     cx="25"

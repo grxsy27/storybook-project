@@ -4,7 +4,6 @@ import './Progress3.css';
 export const Progress3 = ({ steps = 6, currentStep = 1 }) => {
     const [activeStep, setActiveStep] = useState(currentStep);
 
-    // Sync state if the storybook prop changes
     useEffect(() => {
         setActiveStep(currentStep);
     }, [currentStep]);

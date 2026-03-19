@@ -2,7 +2,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    /* Gap between pills */
+    
     padding: 10px;
 }
 
@@ -10,27 +10,27 @@
     width: 44px;
     height: 12px;
     border-radius: 6px;
-    /* Creates the pill/capsule shape */
+    
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
-/* Completed: Light Teal/Baby Blue */
+
 .progress3-pill.completed {
     background-color: #b3e8f5;
 }
 
-/* Active: Bright Cyan */
+
 .progress3-pill.active {
     background-color: #27D0FF;
 }
 
-/* Inactive: Very Light Grey */
+
 .progress3-pill.inactive {
     background-color: #e8eef0;
 }
 
-/* Interaction */
+
 .progress3-pill:hover {
     filter: brightness(0.9);
     transform: translateY(-1px);

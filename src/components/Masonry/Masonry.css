@@ -6,7 +6,6 @@
     --table-family-font: "poppins", sans-serif;
 }
 
-/* ── Masonry Container (CSS Columns approach) ─────────── */
 .masonry {
     column-count: var(--masonry-cols, 3);
     column-gap: var(--masonry-gap, 24px);
@@ -14,9 +13,8 @@
     margin: 0 auto;
 }
 
-/* ── Individual Masonry Item Base (Matching .card) ────── */
 .masonry__item {
-    break-inside: avoid; /* Prevents an item from splitting across columns */
+    break-inside: avoid; 
     margin-bottom: var(--masonry-gap, 24px);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -34,7 +32,6 @@
     transform: translateY(-4px);
 }
 
-/* ── Theme: Dark (Matches Card) ──────────────── */
 .masonry--theme-dark .masonry__item {
     background-color: var(--primary-color, #103449);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -59,7 +56,6 @@
     color: rgba(255, 255, 255, 0.85);
 }
 
-/* ── Theme: Light ────────────────────────────── */
 .masonry--theme-light .masonry__item {
     background-color: var(--background-white, #FFFFFF);
     border: 1px solid rgba(0, 0, 0, 0.08);
@@ -82,23 +78,19 @@
     color: #374151;
 }
 
-/* ── Parts inside an item ─────────────────────────────── */
-
 .masonry__image-wrapper {
     width: 100%;
     border-radius: 10px;
     margin-bottom: 16px;
     overflow: hidden;
-    /* Aspect ratio omitted so images determine variable card height in Masonry */
+    
 }
 
-/* Variant: filled — solid white box */
 .card-image--filled {
     background-color: var(--background-white, #FFFFFF);
     border: none;
 }
 
-/* Variant: outlined — white box with visible border */
 .card-image--outlined {
     background-color: var(--background-white, #FFFFFF);
     border: 1.5px solid rgba(255, 255, 255, 0.4);
@@ -106,7 +98,7 @@
 
 .masonry__image {
     width: 100%;
-    display: block; /* Removes bottom spacing from inline images */
+    display: block; 
     object-fit: cover;
 }
 
@@ -140,8 +132,6 @@
     line-height: 1.5;
     word-break: break-word;
 }
-
-/* ── Responsive adjustments ───────────────────────────── */
 
 @media (max-width: 900px) {
     .masonry {

@@ -39,7 +39,7 @@
     cursor: not-allowed;
 }
 
-/* Medium Size (Default) */
+
 .storybook-Switch--medium {
     width: 60px;
     height: 34px;
@@ -56,7 +56,7 @@
     transform: translateX(26px);
 }
 
-/* Small Size */
+
 .storybook-Switch--small {
     width: 44px;
     height: 24px;
@@ -73,7 +73,7 @@
     transform: translateX(20px);
 }
 
-/* Large Size */
+
 .storybook-Switch--large {
     width: 76px;
     height: 44px;
@@ -90,7 +90,7 @@
     transform: translateX(32px);
 }
 
-/* Wrapper Layout */
+
 .storybook-Switch-Wrapper {
     display: inline-flex;
     align-items: center;

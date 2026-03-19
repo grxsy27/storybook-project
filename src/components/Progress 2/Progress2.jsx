@@ -4,7 +4,6 @@ import './Progress2.css';
 export const Progress2 = ({ steps = 4, currentStep = 1 }) => {
     const [activeStep, setActiveStep] = useState(currentStep);
 
-    // Sync state if Storybook controls change the currentStep prop
     useEffect(() => {
         setActiveStep(currentStep);
     }, [currentStep]);
@@ -19,14 +18,14 @@ export const Progress2 = ({ steps = 4, currentStep = 1 }) => {
 
                 return (
                     <React.Fragment key={stepNumber}>
-                        {/* Circle Indicator */}
+                        {}
                         <div
                             className={`progress-step ${isCompleted ? 'completed' : ''} ${isActive ? 'active' : ''} ${isInactive ? 'inactive' : ''}`}
                             onClick={() => setActiveStep(stepNumber)}
                             title={`Switch to step ${stepNumber}`}
                         />
-                        
-                        {/* Connecting Line */}
+
+                        {}
                         {stepNumber < steps && (
                             <div className={`progress-line ${isCompleted ? 'line-completed' : 'line-inactive'}`} />
                         )}

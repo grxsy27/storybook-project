@@ -1,4 +1,4 @@
-/* Base icon wrapper */
+
 .storybook-icon {
     display: inline-flex;
     align-items: center;
@@ -6,23 +6,23 @@
     width: 24px;
     height: 24px;
     color: #103449;
-    /* SVG uses currentColor, so this sets the icon fill */
+    
     cursor: pointer;
     transition: color 0.2s ease;
-    /* Smooth color transition on hover */
+    
 }
 
-/* Hover state — icon turns cyan/blue */
+
 .storybook-icon:hover {
     color: #27D0FF;
 }
 
-/* Active / pressed state — returns to base color */
+
 .storybook-icon:active {
     color: #103449;
 }
 
-/* Disabled state — grey out and block interactions */
+
 .storybook-icon--disabled,
 .storybook-icon:disabled,
 .storybook-icon:hover:disabled,

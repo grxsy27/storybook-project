@@ -1,6 +1,4 @@
-/* =============================================
-   Shimmer keyframe
-   ============================================= */
+
 @keyframes sm-shimmer {
     0% {
         background-position: -600px 0;
@@ -22,16 +20,14 @@
     animation: sm-shimmer 1.4s ease-in-out infinite;
 }
 
-/* =============================================
-   Modal container
-   ============================================= */
+
 .sm-modal {
     display: flex;
     flex-direction: column;
     width: 580px;
     min-height: 520px;
     background: #ffffff;
-    /* border: 2px solid #7ac9f5; */
+    
     border-radius: 12px;
     overflow: hidden;
     padding: 20px 24px 16px;
@@ -39,9 +35,7 @@
     gap: 14px;
 }
 
-/* =============================================
-   Top bar: tag pill + close dot
-   ============================================= */
+
 .sm-topbar {
     display: flex;
     align-items: center;
@@ -61,9 +55,7 @@
     flex-shrink: 0;
 }
 
-/* =============================================
-   Heading pill
-   ============================================= */
+
 .sm-heading-row {
     display: flex;
 }
@@ -74,9 +66,7 @@
     border-radius: 11px;
 }
 
-/* =============================================
-   Three cards row
-   ============================================= */
+
 .sm-cards-row {
     display: flex;
     gap: 16px;
@@ -88,17 +78,13 @@
     border-radius: 10px;
 }
 
-/* =============================================
-   Empty body space
-   ============================================= */
+
 .sm-body {
     flex: 1;
     min-height: 180px;
 }
 
-/* =============================================
-   Footer: scroll indicator + action buttons
-   ============================================= */
+
 .sm-footer {
     display: flex;
     flex-direction: column;

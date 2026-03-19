@@ -42,12 +42,12 @@ const Radio = ({
     );
 };
 
-export const RadioGroup = ({ 
-    options = [], 
-    name, 
-    defaultValue, 
-    direction = 'vertical', 
-    onChange 
+export const RadioGroup = ({
+    options = [],
+    name,
+    defaultValue,
+    direction = 'vertical',
+    onChange
 }) => {
     const [selectedValue, setSelectedValue] = useState(defaultValue);
 

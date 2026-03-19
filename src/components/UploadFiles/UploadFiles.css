@@ -1,10 +1,10 @@
-/* ── Base button ──────────────────────────────────────────── */
+
 .storybook-upload {
     display: inline-flex;
     align-items: center;
     gap: 10px;
     padding: 8px 20px;
-    /* Adjusted to match visual weight of image */
+    
     border-radius: 6px;
     border: 2px solid transparent;
     font-family: 'Poppins', sans-serif;
@@ -18,7 +18,7 @@
         border-color 0.18s ease;
 }
 
-/* ── Primary (filled) variant (Default in image) ───────────── */
+
 .storybook-upload--primary {
     background-color: #103449;
     border-color: #103449;
@@ -27,7 +27,7 @@
 
 .storybook-upload--primary:hover:not(:disabled) {
     background-color: transparent;
-    /* Subtle shift for hover */
+    
     border-color: #103449;
     color: #103449;
 }
@@ -37,7 +37,7 @@
     border-color: #0b2536;
 }
 
-/* ── Outline variant ─────────────────────────────────────── */
+
 .storybook-upload--outline {
     background-color: #ffffff;
     border-color: #103449;
@@ -50,7 +50,7 @@
     color: white;
 }
 
-/* ── Disabled state ───────────────────────────────────────── */
+
 .storybook-upload:disabled,
 .storybook-upload--disabled {
     background-color: #F3F4F6;

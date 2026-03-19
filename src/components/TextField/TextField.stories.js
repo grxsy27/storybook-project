@@ -25,7 +25,6 @@ export default {
     },
 }
 
-// Small text field
 export const Small = {
     args: {
         size: 'small',
@@ -35,7 +34,6 @@ export const Small = {
     }
 }
 
-// Medium text field
 export const Medium = {
     args: {
         size: 'medium',
@@ -45,7 +43,6 @@ export const Medium = {
     }
 }
 
-// Large text field
 export const Large = {
     args: {
         size: 'large',
@@ -55,7 +52,6 @@ export const Large = {
     }
 }
 
-// Disabled state
 export const Disabled = {
     args: {
         size: 'medium',

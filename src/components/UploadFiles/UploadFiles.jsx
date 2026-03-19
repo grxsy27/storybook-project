@@ -1,7 +1,6 @@
 import React, { useRef } from 'react';
 import './UploadFiles.css';
 
-// Upload SVG icon
 const UploadIcon = () => (
     <svg
         width="18"
@@ -21,9 +20,9 @@ const UploadIcon = () => (
     </svg>
 );
 
-export const UploadFiles = ({ 
-    label = 'UPLOAD FILES', 
-    variant = 'primary', 
+export const UploadFiles = ({
+    label = 'UPLOAD FILES',
+    variant = 'primary',
     disabled = false,
     onFileSelect,
     accept = "*",

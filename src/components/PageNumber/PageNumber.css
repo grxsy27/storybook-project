@@ -1,4 +1,4 @@
-/* ── Wrapper: lays out buttons in a row ─────────────────────── */
+
 .storybook-page-number {
     display: flex;
     flex-direction: row;
@@ -6,7 +6,7 @@
     gap: 8px;
 }
 
-/* ── Each page button ───────────────────────────────────────── */
+
 .storybook-page-number__btn {
     width: 40px;
     height: 40px;
@@ -31,7 +31,7 @@
     color: #ffffff;
 }
 
-/* ── Active (selected) page ─────────────────────────────────── */
+
 .storybook-page-number__btn--active {
     background: #103449;
     color: #ffffff;

@@ -9,7 +9,6 @@ export default {
     },
 };
 
-/* Page 1 active — matches the reference screenshot */
 export const FirstPage = {
     args: {
         currentPage: 1,
@@ -17,7 +16,6 @@ export const FirstPage = {
     },
 };
 
-/* Page 2 active */
 export const SecondPage = {
     args: {
         currentPage: 2,
@@ -25,7 +23,6 @@ export const SecondPage = {
     },
 };
 
-/* Page 3 active */
 export const ThirdPage = {
     args: {
         currentPage: 3,
@@ -33,7 +30,6 @@ export const ThirdPage = {
     },
 };
 
-/* More pages */
 export const ManyPages = {
     args: {
         currentPage: 3,

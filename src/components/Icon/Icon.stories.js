@@ -12,14 +12,12 @@ export default {
     },
 }
 
-// Default (enabled) state — hover over it in Storybook to see the cyan highlight
 export const Primary = {
     args: {
         disabled: false,
     }
 }
 
-// Disabled state — grey, faded, cursor: not-allowed
 export const Disabled = {
     args: {
         disabled: true,

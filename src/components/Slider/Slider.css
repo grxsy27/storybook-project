@@ -1,4 +1,4 @@
-/* Slider wrapper */
+
 .slider-wrapper {
     position: relative;
     display: flex;
@@ -8,7 +8,7 @@
     box-sizing: border-box;
 }
 
-/* Track container holds fill + thumb + hidden native input */
+
 .slider-track-container {
     position: relative;
     width: 50%;
@@ -17,7 +17,7 @@
     background-color: #F1F5F9;
 }
 
-/* Filled portion of the track */
+
 .slider-fill {
     position: absolute;
     top: 0;
@@ -25,11 +25,11 @@
     height: 100%;
     border-radius: 999px;
     background-color: #F1F5F9;
-    /* default: same as track (no visible fill) */
+    
     pointer-events: none;
 }
 
-/* Thumb circle */
+
 .slider-thumb {
     position: absolute;
     top: 50%;
@@ -43,7 +43,7 @@
     transition: left 0.05s ease;
 }
 
-/* Hidden native range input overlaid for interaction */
+
 .slider-input {
     position: absolute;
     top: 0;
@@ -56,9 +56,9 @@
     padding: 0;
 }
 
-/* ── Color variants ── */
 
-/* Default: light grey track, no colored fill */
+
+
 .slider--default .slider-track-container {
     background-color: #F1F5F9;
 }
@@ -67,7 +67,7 @@
     background-color: #F1F5F9;
 }
 
-/* Teal variant */
+
 .slider--teal .slider-track-container {
     background-color: #F1F5F9;
 }

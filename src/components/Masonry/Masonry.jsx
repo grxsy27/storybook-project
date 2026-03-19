@@ -6,29 +6,28 @@ export const Masonry = ({
     columns = 3,
     gap = 24,
     variant = 'filled',
-    theme = 'dark' // 'dark' or 'light'
+    theme = 'dark'
 }) => {
-    // Determine the max columns for inline style (helps with responsive fallback)
+
     const style = {
         '--masonry-cols': columns,
         '--masonry-gap': `${gap}px`
     };
 
-    // Fallback if no items provided
     const displayItems = items.length > 0 ? items : getDefaultItems();
 
     return (
         <div className={`masonry masonry--theme-${theme}`} style={style}>
             {displayItems.map((item, index) => (
                 <div key={index} className="masonry__item">
-                    {/* Render Image or placeholder if an image exists */}
+                    {}
                     {item.image && (
                         <div className={`masonry__image-wrapper card-image--${variant}`}>
                             <img src={item.image} alt={item.title || `Item ${index}`} className="masonry__image" />
                         </div>
                     )}
-                    
-                    {/* Render Content exactly like Card body */}
+
+                    {}
                     {(item.title || item.subtitle || item.description) && (
                         <div className="masonry__content">
                             {item.title && <h2 className="masonry__title">{item.title}</h2>}
@@ -42,7 +41,6 @@ export const Masonry = ({
     );
 };
 
-// Default items representing cats of varying description lengths to demonstrate masonry stagger
 function getDefaultItems() {
     return [
         {

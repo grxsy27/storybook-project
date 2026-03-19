@@ -19,13 +19,13 @@
   transition: all 0.3s ease;
 }
 
-/* 1. Standard Burger (Left) */
+
 .icon-burger .line {
   height: var(--line-height);
   width: 100%;
 }
 
-/* 2. Aligned/Staggered (Middle Top) */
+
 .icon-aligned {
   align-items: flex-end;
 }
@@ -36,7 +36,7 @@
 .icon-aligned .dot-2 { width: 100%; }
 .icon-aligned .dot-3 { width: 40%; }
 
-/* 3. Vertical Dots (Right) */
+
 .icon-vertical {
   align-items: center;
   height: var(--icon-size);
@@ -47,7 +47,7 @@
   border-radius: 50%;
 }
 
-/* 4. Horizontal Dots (Bottom Left) */
+
 .icon-horizontal {
   flex-direction: row;
   align-items: center;

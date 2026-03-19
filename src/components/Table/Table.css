@@ -1,7 +1,6 @@
 :root {
     --primary-color: #103449;
-    /* --secondary-color: 
-    --tertiary-color: */
+    
     --background-white: #FFFFFF;
     --accent-color: #27D0FF;
     --text-color: #0F172A;
@@ -16,7 +15,7 @@
 .table-container {
   border: 1px solid #e0e0e0;
   border-radius: 8px;
-  overflow: hidden; /* Ensures the header background doesn't bleed over rounded corners */
+  overflow: hidden; 
   font-family: var(--table-family-font);
   font-weight: var(--table-font-weight);
   width: 100%;
@@ -48,7 +47,7 @@
   border-bottom: 1px solid var(--primary-gray);
 }
 
-/* Remove border from the last row to match the image container */
+
 .custom-table tbody tr:last-child td {
   border-bottom: none;
 }

@@ -6,7 +6,6 @@
     --table-family-font: "poppins", sans-serif;
 }
 
-/* ── Grid Container ─────────── */
 .grid-legacy {
     display: grid;
     grid-template-columns: repeat(var(--grid-cols, 3), 1fr);
@@ -15,7 +14,6 @@
     margin: 0 auto;
 }
 
-/* ── Individual Grid Item Base ──────────────── */
 .grid-legacy__item {
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -32,7 +30,6 @@
     transform: translateY(-4px);
 }
 
-/* ── Theme: Dark (Matches Card) ──────────────── */
 .grid-legacy--theme-dark .grid-legacy__item {
     background-color: var(--primary-color, #103449);
     border: 1px solid rgba(255, 255, 255, 0.2);
@@ -57,7 +54,6 @@
     color: rgba(255, 255, 255, 0.85);
 }
 
-/* ── Theme: Light ────────────────────────────── */
 .grid-legacy--theme-light .grid-legacy__item {
     background-color: var(--background-white, #FFFFFF);
     border: 1px solid rgba(0, 0, 0, 0.08);
@@ -80,7 +76,6 @@
     color: #374151;
 }
 
-/* ── Image Wrapper (Matching .card-image) ───────────────── */
 .grid-legacy__image-wrapper {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -93,13 +88,11 @@
     flex-shrink: 0;
 }
 
-/* Variant: filled — solid white box */
 .card-image--filled {
     background-color: var(--background-white, #FFFFFF);
     border: none;
 }
 
-/* Variant: outlined — white box with visible border */
 .card-image--outlined {
     background-color: var(--background-white, #FFFFFF);
     border: 1.5px solid rgba(255, 255, 255, 0.4);
@@ -112,7 +105,6 @@
     display: block;
 }
 
-/* ── Content (Matching .card-body and font styles) ──────── */
 .grid-legacy__content {
     display: flex;
     flex-direction: column;
@@ -147,8 +139,6 @@
     line-height: 1.5;
     word-break: break-word;
 }
-
-/* ── Responsive adjustments ───────────────────────────── */
 
 @media (max-width: 900px) {
     .grid-legacy {

@@ -6,7 +6,6 @@ export const Table = ({ data }) => {
     return <div className="table-empty">No data available</div>;
   }
 
-  // Generate headers from the keys of the first object
   const headers = Object.keys(data[0]);
 
   return (

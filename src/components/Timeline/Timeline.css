@@ -4,14 +4,14 @@
     font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-/* Each row: dot+line on left, label on right */
+
 .timeline__entry {
     display: flex;
     align-items: flex-start;
     gap: 14px;
 }
 
-/* Track: holds the dot and the dashed line below it */
+
 .timeline__track {
     display: flex;
     flex-direction: column;
@@ -19,7 +19,7 @@
     flex-shrink: 0;
 }
 
-/* Dot */
+
 .timeline__dot {
     width: 28px;
     height: 28px;
@@ -37,7 +37,7 @@
     border: none;
 }
 
-/* Dashed vertical connector */
+
 .timeline__line {
     width: 2px;
     height: 44px;
@@ -45,7 +45,7 @@
     margin-top: 2px;
 }
 
-/* Label */
+
 .timeline__label {
     font-size: 13px;
     font-weight: 700;
