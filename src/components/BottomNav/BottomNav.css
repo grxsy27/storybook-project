@@ -1,4 +1,4 @@
-/* ── Wrapper nav ───────────────────────────────────────── */
+
 .bottom-nav {
     display: inline-flex;
     align-items: center;
@@ -9,7 +9,7 @@
     box-sizing: border-box;
 }
 
-/* ── PRIMARY — white background ───────────────────────── */
+
 .bottom-nav--primary {
     background-color: #ffffff;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.10);
@@ -29,7 +29,7 @@
     color: #27D0FF;
 }
 
-/* ── SECONDARY — navy background ──────────────────────── */
+
 .bottom-nav--secondary {
     background-color: #103449;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.20);
@@ -48,7 +48,7 @@
     color: #27D0FF;
 }
 
-/* ── Tab list ─────────────────────────────────────────── */
+
 .bottom-nav__list {
     display: flex;
     align-items: center;
@@ -64,7 +64,7 @@
     display: flex;
 }
 
-/* ── Individual tab button ────────────────────────────── */
+
 .bottom-nav__tab {
     flex: 1;
     display: flex;

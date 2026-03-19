@@ -1,16 +1,6 @@
 import React from 'react';
 import './ButtonGroup.css';
 
-/**
- * ButtonGroup
- *
- * Props:
- *  - options    : [{ label, value, disabled? }]  — buttons to render
- *  - variant    : 'primary' | 'secondary'         — fill vs outline
- *  - direction  : 'horizontal' | 'vertical'       — layout axis
- *  - onChange   : (value) => void                 — callback on click
- *  - name       : string                          — aria label for the group
- */
 export const ButtonGroup = ({
     options = [],
     variant = 'primary',

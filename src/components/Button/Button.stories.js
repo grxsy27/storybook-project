@@ -56,7 +56,6 @@ export const Numeral = {
     }
 };
 
-// Ghost / Text-only variant
 export const Ghost = {
     args: {
         label: 'Select',

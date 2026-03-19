@@ -23,9 +23,6 @@ export default {
     },
 }
 
-// ── Stories ────────────────────────────────────────────────
-
-// White background, dark border — for use on light backgrounds
 export const Outline = {
     args: {
         label: 'DELETE',
@@ -34,7 +31,6 @@ export const Outline = {
     }
 }
 
-// Dark navy fill — default filled style
 export const Primary = {
     args: {
         label: 'DELETE',
@@ -43,7 +39,6 @@ export const Primary = {
     }
 }
 
-// Greyed out, not interactive
 export const Disabled = {
     args: {
         label: 'DELETE',
@@ -52,7 +47,6 @@ export const Disabled = {
     }
 }
 
-// Outline variant in disabled state
 export const OutlineDisabled = {
     args: {
         label: 'DELETE',

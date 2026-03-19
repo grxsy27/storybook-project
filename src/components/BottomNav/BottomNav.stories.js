@@ -24,8 +24,6 @@ export default {
 
 const defaultLinks = ['Tab 1', 'Tab 2', 'Tab 3', 'Tab 4'];
 
-/* ── INDIVIDUAL STORIES ──────────────────────────────── */
-
 export const Primary = {
     name: 'Primary',
     args: {
@@ -44,7 +42,6 @@ export const Secondary = {
     },
 };
 
-/* ── PREVIEW — both variants in purple dashed box ─────── */
 export const Preview = {
     render: () =>
         React.createElement(

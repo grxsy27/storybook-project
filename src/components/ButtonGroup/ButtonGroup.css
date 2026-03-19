@@ -1,11 +1,11 @@
-/* ButtonGroup.css */
+
 
 .storybook-button-group {
     display: inline-flex;
     font-family: 'Poppins', sans-serif;
 }
 
-/* ── Direction ── */
+
 .storybook-button-group--horizontal {
     flex-direction: row;
 }
@@ -14,7 +14,7 @@
     flex-direction: column;
 }
 
-/* ── Shared button base ── */
+
 .storybook-button-group__btn {
     font-family: 'Poppins', sans-serif;
     font-size: 14px;
@@ -26,22 +26,22 @@
     border: none;
     outline: none;
     transition: background-color 0.15s ease, color 0.15s ease;
-    /* Remove all rounding by default; corners added via :first-child / :last-child */
+    
     border-radius: 0;
     white-space: nowrap;
 }
 
-/* ── PRIMARY variant (dark filled) ── */
+
 .storybook-button-group--primary .storybook-button-group__btn {
     background-color: #103449;
     color: #ffffff;
-    /* thin separator between buttons */
+    
     border-right: 1px solid rgba(255, 255, 255, 0.2);
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
  .storybook-button-group--primary .storybook-button-group__btn:hover {
-    /* background-color: red; */
+    
     border: 1px solid white;
     
 } 
@@ -50,7 +50,7 @@
     background-color: #0b2535;
 }
 
-/* remove trailing separator */
+
 .storybook-button-group--primary.storybook-button-group--horizontal .storybook-button-group__btn:last-child {
     border-right: none;
 }
@@ -60,24 +60,23 @@
 }
 
 
-/* ── SECONDARY variant (outline) ── */
+
 .storybook-button-group--secondary .storybook-button-group__btn{
     background-color: transparent;
     color: #103449;
-    /* outer border for whole group comes from wrapper; 
-       inner separators between buttons */
+    
     border-top: 1px solid #103449;
     border-bottom: 1px solid #103449;
     border-left: 1px solid #103449;
     border-right: none;
 }
 
-/* close the right edge on last child */
+
 .storybook-button-group--secondary .storybook-button-group__btn:last-child {
     border-right: 1px solid #103449;
 }
 
-/* vertical secondary – re-map borders */
+
 .storybook-button-group--secondary.storybook-button-group--vertical .storybook-button-group__btn {
     border-top: 1px solid #103449;
     border-bottom: none;
@@ -90,7 +89,7 @@
 }
 
 .storybook-button-group--secondary .storybook-button-group__btn:hover {
-    /* background-color: rgba(16, 52, 73, 0.07); */
+    
     border: 1px solid #103449;
     font-weight: 900px;
 }
@@ -100,33 +99,33 @@
     color: white;
 }
 
-/* ── Rounded corners on the outer edges ── */
 
-/* Horizontal – first button: top-left + bottom-left */
+
+
 .storybook-button-group--horizontal .storybook-button-group__btn:first-child {
     border-top-left-radius: 8px;
     border-bottom-left-radius: 8px;
 }
 
-/* Horizontal – last button: top-right + bottom-right */
+
 .storybook-button-group--horizontal .storybook-button-group__btn:last-child {
     border-top-right-radius: 8px;
     border-bottom-right-radius: 8px;
 }
 
-/* Vertical – first button: top-left + top-right */
+
 .storybook-button-group--vertical .storybook-button-group__btn:first-child {
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
 }
 
-/* Vertical – last button: bottom-left + bottom-right */
+
 .storybook-button-group--vertical .storybook-button-group__btn:last-child {
     border-bottom-left-radius: 8px;
     border-bottom-right-radius: 8px;
 }
 
-/* ── Disabled state ── */
+
 .storybook-button-group__btn:disabled {
     opacity: 0.45;
     cursor: not-allowed;

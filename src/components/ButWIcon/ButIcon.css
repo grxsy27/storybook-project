@@ -1,9 +1,9 @@
-/* ── Base button ──────────────────────────────────────────── */
+
 .storybook-buticon {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    /* Space between icon and label */
+    
     padding: 6px 24px;
     border-radius: 6px;
     border: 2px solid transparent;
@@ -18,19 +18,19 @@
         border-color 0.18s ease;
 }
 
-/* ── Outline variant ─────────────────────────────────────── */
+
 .storybook-buticon--outline {
     background-color: #ffffff;
     border-color: #103449;
     border-width: 1.5px;
     color: #103449;
 
-    /* Icon inherits this via currentColor */
+    
 }
 
 .storybook-buticon--outline:hover:not(:disabled) {
     background-color: #103449;
-    /* border-color: white; */
+    
     color: white;
 }
 
@@ -40,7 +40,7 @@
     color: #103449;
 }
 
-/* ── Primary (filled) variant ────────────────────────────── */
+
 .storybook-buticon--primary,
 .storybook-buticon--primary:hover:not(:disabled),
 .storybook-buticon--primary:active:not(:disabled) {
@@ -50,19 +50,9 @@
 
 }
 
-/* .storybook-buticon--primary:hover:not(:disabled) {
-    background-color: #103449;
-    border-color: #103449;
-    color: white;
-}
 
-.storybook-buticon--primary:active:not(:disabled) {
-    background-color: #0b2536;
-    border-color: #0b2536;
-    color: white;
-} */
 
-/* ── Disabled state (works for both variants) ────────────── */
+
 .storybook-buticon:disabled,
 .storybook-buticon--disabled {
     background-color: #F3F4F6;

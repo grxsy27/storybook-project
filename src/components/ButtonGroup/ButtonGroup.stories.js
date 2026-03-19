@@ -30,8 +30,6 @@ export default {
     },
 };
 
-/* ── Stories ── */
-
 export const PrimaryHorizontal = {
     name: 'Primary · Horizontal',
     args: {
