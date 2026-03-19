@@ -17,7 +17,6 @@ export default {
     },
 };
 
-// Default view showing only one button
 export const SingleButton = {
     args: {
         title: 'Update Successful',
@@ -27,7 +26,6 @@ export const SingleButton = {
     name: 'Single Button',
 };
 
-// Two button view (triggered by adding disagreeText)
 export const TwoButtons = {
     args: {
         title: 'Delete Item?',

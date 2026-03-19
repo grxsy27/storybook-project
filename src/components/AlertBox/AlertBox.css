@@ -51,7 +51,7 @@
 
 .alert-dialog-actions {
     display: flex;
-    justify-content: flex-end; /* Keeps the single button on the right */
+    justify-content: flex-end; 
     gap: 8px;
     padding-top: 10px;
 }

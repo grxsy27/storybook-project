@@ -1,13 +1,13 @@
 import React from 'react';
 import './AlertBox.css';
 
-export const AlertBox = ({ 
-    title = "Notice", 
-    message = "Your action was successful.", 
-    disagreeText, // Optional: if undefined, only one button shows
-    agreeText = "OK", 
-    onDisagree, 
-    onAgree 
+export const AlertBox = ({
+    title = "Notice",
+    message = "Your action was successful.",
+    disagreeText,
+    agreeText = "OK",
+    onDisagree,
+    onAgree
 }) => {
     return (
         <div className="alert-dialog-backdrop">
@@ -17,7 +17,7 @@ export const AlertBox = ({
                     <p className="alert-dialog-message">{message}</p>
                 </div>
                 <div className="alert-dialog-actions">
-                    {/* Only render the second button if text is provided */}
+                    {}
                     {disagreeText && (
                         <button
                             className="alert-dialog-button alert-dialog-button--secondary"
