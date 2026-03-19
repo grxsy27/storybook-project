@@ -1,4 +1,4 @@
-/* ── Base AppBar ───────────────────────────────────────── */
+
 .appbar {
     display: flex;
     align-items: center;
@@ -10,12 +10,12 @@
     transition: background-color 0.2s ease;
 }
 
-/* ── Rounded modifier ─────────────────────────────────── */
+
 .appbar--rounded {
     border-radius: 30px;
 }
 
-/* ── PRIMARY — white background, dark text ────────────── */
+
 .appbar--primary {
     background-color: #ffffff;
     color: #103449;
@@ -46,7 +46,7 @@
     color: #27D0FF;
 }
 
-/* ── SECONDARY — dark navy background, white text ─────── */
+
 .appbar--secondary {
     background-color: #103449;
     color: #ffffff;
@@ -76,7 +76,7 @@
     color: #27D0FF;
 }
 
-/* ── Logo ─────────────────────────────────────────────── */
+
 .appbar__logo {
     display: flex;
     flex-direction: column;
@@ -104,7 +104,7 @@
     text-transform: uppercase;
 }
 
-/* ── Logo image (when logoSrc is provided) ────────────── */
+
 .appbar__logo-img {
     height: 36px;
     width: auto;
@@ -113,7 +113,7 @@
     display: block;
 }
 
-/* ── Nav links ────────────────────────────────────────── */
+
 .appbar__nav {
     display: flex;
     align-items: center;
@@ -131,7 +131,7 @@
     transition: color 0.15s ease;
 }
 
-/* ── Hamburger button ─────────────────────────────────── */
+
 .appbar__menu-btn {
     display: flex;
     align-items: center;

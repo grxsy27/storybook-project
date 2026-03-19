@@ -21,7 +21,6 @@ export default {
     },
 }
 
-// Default: dark envelope + cyan count bubble (hover to see cyan icon)
 export const Default = {
     args: {
         variant: 'default',
@@ -30,7 +29,6 @@ export const Default = {
     }
 }
 
-// Pressed: click Default to toggle — envelope turns cyan, badge disappears
 export const Pressed = {
     args: {
         variant: 'no-badge',
@@ -39,7 +37,6 @@ export const Pressed = {
     }
 }
 
-// Disabled: gray envelope + no count bubble
 export const Disabled = {
     args: {
         variant: 'default',

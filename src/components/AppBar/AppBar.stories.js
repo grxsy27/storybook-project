@@ -47,8 +47,6 @@ export default {
 
 const defaultLinks = ['Online Booking', 'New Travel Request', 'New Expense Report'];
 
-/* ── INDIVIDUAL STORIES ──────────────────────────────── */
-
 export const PrimaryFlat = {
     name: 'Primary / Flat',
     args: {
@@ -101,7 +99,6 @@ export const SecondaryRounded = {
     },
 };
 
-/* ── PREVIEW — all four stacked inside purple dashed box ─ */
 export const Preview = {
     render: () =>
         React.createElement(

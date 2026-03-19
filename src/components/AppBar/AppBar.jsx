@@ -20,7 +20,7 @@ export const AppBar = ({
 
     return (
         <nav className={classes}>
-            {/* Logo area — shows image if logoSrc is provided, otherwise text */}
+            {}
             <div className="appbar__logo">
                 {logoSrc ? (
                     <img
@@ -36,7 +36,7 @@ export const AppBar = ({
                 )}
             </div>
 
-            {/* Nav links */}
+            {}
             <ul className="appbar__nav">
                 {navLinks.map((link, i) => (
                     <li key={i} className="appbar__nav-item">
@@ -45,7 +45,7 @@ export const AppBar = ({
                 ))}
             </ul>
 
-            {/* Hamburger icon */}
+            {}
             <button className="appbar__menu-btn" aria-label="Open menu">
                 <svg
                     width="22"
